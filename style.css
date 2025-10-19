@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --primary: #FF451B;
+  --secondary: #FFB324;
+  --white: #ffffff;
+
+  --black-1: #262525;
+  --black-2: #000000;
+  --black-3: #0F172A;
+  --black-4: #0F1F2A;
+
+  --navy-1: #F1FAFF;
+
+  --gray-1: #CACDD3;
+  --gray-2: #888888;
+  --gray-3: #354357;
+}
+
+* {
+  font-family: 'Barlow', sans-serif;
+}
+
+/* ----- NAVBAR ----- */
+header {
+  background-color: var(--navy-1);
+  padding: 10px 0;
+}
+
+.navbar {
+  padding: 0.8rem 2rem;
+}
+
+.navbar img {
+  height: 50px;
+}
+
+/* liens */
+.nav-link {
+  font-size: 18px;
+  margin: 0 12px;
+  color: var(--black-1) !important;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: var(--primary) !important;
+}
+
+/* bouton download */
+.btn-warning {
+  background-color: var(--primary);
+  border: none;
+  color: var(--white);
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+.navbar {
+  background-color: var(--navy-1) !important;
+}
+
+
+.btn-warning:hover {
+  background-color: var(--secondary);
+  color: var(--black-2);
+}
+.section-top-title {
+  font-weight: 500;
+  font-size: 22px;
+  color: var(--primary);
+  margin-bottom: 5px;
+}
+
+.section-description {
+  font-weight: 400;
+  font-size: 18px;
+  color: var(--gray-2);
+  margin-bottom: 15px;
+}
+
+.section-title {
+  font-weight: 500;
+  font-size: 48px;
+  color: var(--black-2);
+  margin-bottom: 15px;
+}
+.img-service{
+  height: 80px;
+  width: 80px;
+  background-color:var(--primary);
+  margin-right: auto;
+  margin-left: auto;
+  border-radius: 50%;
+}
+.service-card{
+  padding: 5px;
+  border: none;
+  box-shadow: rgb;
+  margin: 4px;
+}
+.service-card:hover{
+  border: solid  2px var(--primary);
+}
+aside{
+  background-color: var(--primary);
+  padding-bottom: 50px;
+  padding-top: 50px;
+}
+article{
+  margin-top: 30px;
+}
+ footer img{
+  height: 370px;
+  width: 370px;
+  padding:10x;
+  margin: 15px;;
+  
+}
